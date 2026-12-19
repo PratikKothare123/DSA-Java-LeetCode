@@ -29,5 +29,7 @@ int slow = arr[0];
         int[] arr = {1,3,4,2,2};
 
         System.out.println("Duplicate: " + findDuplicate(arr));
+
+        // System.out.println("");
     }
 }
